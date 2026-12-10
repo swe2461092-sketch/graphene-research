@@ -1,0 +1,33 @@
+&CONTROL
+  calculation = 'nscf',
+  prefix = 'lic6',
+  outdir = './tmp',
+  pseudo_dir = '../pseudo',
+/
+&SYSTEM
+  ibrav = 4,
+  a = 4.260000,
+  c = 20.000000,
+  nat = 7,
+  ntyp = 2,
+  ecutwfc = 65.0,
+  ecutrho = 260.0,
+  nbnd = 24,
+  occupations = 'tetrahedra',
+/
+&ELECTRONS
+  conv_thr = 1.0d-8,
+/
+ATOMIC_SPECIES
+  C  12.011  C.pz-hgh.UPF
+  Li  6.940  Li.pz-hgh.UPF
+ATOMIC_POSITIONS {crystal}
+  C  0.3333333333  0.0000000000  0.5000000000
+  C  0.3333333333  0.3333333333  0.5000000000
+  C  0.0000000000  0.3333333333  0.5000000000
+  C  0.6666666667  0.0000000000  0.5000000000
+  C  0.6666666667  0.6666666667  0.5000000000
+  C  0.0000000000  0.6666666667  0.5000000000
+  Li 0.0000000000  0.0000000000  0.5915000000
+K_POINTS {automatic}
+  28 28 1 0 0 0
